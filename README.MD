@@ -36,8 +36,9 @@ A machine learning pipeline that applies a **Genetic Algorithm (GA)** to optimiz
 
 ### Interactive Streamlit Dashboard
 
-<!-- Replace the line below with your dashboard screenshot once captured -->
-> 📌 **Dashboard screenshot coming soon** — run `streamlit run dashboard.py` to see the interactive app.
+| File Upload & Data Preview | GA Results & Prediction Overlay |
+| :---: | :---: |
+| ![Dashboard Upload View](assets/dashboard_upload.png) | ![Dashboard Results View](assets/dashboard_results.png) |
 
 ---
 

@@ -1,6 +1,6 @@
 # CS:GO Skin Price Prediction with Genetic Algorithm Regression
 
-A time-series regression pipeline and interactive **Streamlit** app that uses an **Elitist Genetic Algorithm (GA)** to optimize the coefficients of an autoregressive model forecasting Steam Marketplace CS:GO weapon skin price changes. Across 9 benchmark configurations on **AK-47 | The Empress** (May 2021 – Mar 2023), weekly aggregation with 7 lag parameters achieved the lowest Mean Squared Error (**0.001598**) in **2.53 seconds**.
+A time-series regression-based pipeline and interactive **Streamlit** app that uses an **Elitist Genetic Algorithm (GA)** to optimize the coefficients of an autoregressive model forecasting Steam Marketplace CS:GO weapon skin price changes. Across 9 benchmark configurations on **AK-47 | The Empress** (May 2021 – Mar 2023), weekly aggregation with 7 lag parameters achieved the lowest Mean Squared Error (**0.001598**) in **2.53 seconds**.
 
 ## Interactive Streamlit Dashboard
 
